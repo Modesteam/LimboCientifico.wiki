@@ -69,7 +69,7 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 
 # Entregáveis do Projeto
 
-**Pardal** possuirá, ao todo, dois entregáveis, com seus [marcos]{marcos-do-projeto} definidos de acordo com a ementa da disciplina, são eles:
+**Pardal** possuirá, ao todo, dois entregáveis, com seus [[marcos|marcos-do-projeto]] definidos de acordo com a ementa da disciplina, são eles:
 
 ## Release 01
 
@@ -83,4 +83,5 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 * **Período de Desenvolvimento**: De 10/05/2015 à 21/06/2015;
 * **Data da Entrega**: 27/06/2015.
 
-# Marcos do Projeto [[My Internal Link|marcos-do-projeto]]
+# Marcos do Projeto
+
