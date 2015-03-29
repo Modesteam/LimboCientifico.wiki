@@ -24,8 +24,7 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 
 # Riscos do Projeto
 
-1. **Pardal** não tornar mais transparente os dados disponibilizados pelo DPRF;
-	**Plano de Ação**: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
+1. **Pardal** não tornar mais transparente os dados disponibilizados pelo DPRF;	**Plano de Ação**: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
 
 1. O projeto não traz retornos consideráveis para a população brasileira;
 	**Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
