@@ -48,9 +48,9 @@ Durante a fase de iniciação, qualquer estimativa de custo contém consigo uma 
 
 *. **(Ti)me**: Nosso time é constituído por 11 estudantes de Engenharia de Software, nas quais serão considerados para este projeto como Engenheiros de Software convencionais de São Paulo. Não haverá, também, diferenças de salário entre os integrantes, mesmo que seus papéis divergem no que tange gestão e desenvolvimento. Todos serão considerados como iguais profissionais, Engenheiros de Software;
 
-*. **(A)paratos Tecnológicos**: Consideraremos um custo inicial de R$ 4.000,00 para cada integrante do time para a aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto. Isto inclui: Computadores, licenças de software, etc;
+* **(A)paratos Tecnológicos**: Consideraremos um custo inicial de R$ 4.000,00 para cada integrante do time para a aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto. Isto inclui: Computadores, licenças de software, etc;
 
-*. **(S)crum Masters**: Consideraremos, também, os dois Coaches como Scrum Masters, em um valor salarial mensal de R$ 8.000,00[3](http://www.ceviu.com.br/buscar/vaga/emprego-gerente-de-projetos-scrum-master-curitiba-pr-135197 );
+* **(S)crum Masters**: Consideraremos, também, os dois Coaches como Scrum Masters, em um valor salarial mensal de R$ 8.000,00[3](http://www.ceviu.com.br/buscar/vaga/emprego-gerente-de-projetos-scrum-master-curitiba-pr-135197 );
 
 *. **(P)roduct Manager**: Consideraremos, por fim, o professor da disciplina como Product Manager, em um valor salarial mensal de R$ 12.000,00[4](http://www.federprogetti.org/main/media/pages/63/attach/guida_salarial_brasil_2013.pdf);
 
