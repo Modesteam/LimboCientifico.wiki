@@ -101,6 +101,20 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 |--------------------|--------------------------------------|:---------------------------------------:|
 |Condutores de veículos|É habilitado para dirigir veículos em dada(s) categoria(s).|Tomar conhecimento sobre a incidência de infrações de trânsito nos trajetos em que é condutor de veículo.|
 |Pessoas em território brasileiro|-|Visto que a locomoção por diversos trajetos envolvem rodovias federais é inevitável que quaisquer pessoas que estejam em território brasileiro façam uso das mesmas.|
+|Governo Federal|Responsável pelas rodovias federais (BR).|Identificar áreas de atuação para investir em campanhas de conscientização ou até mesmo nos mecanismos envolvidos nos processos de infração de trânsito.|
+
+
+## Papéis e responsabilidades
+A equipe é composta por dois papéis bem definidos: gerente do projeto e desenvolvedor. E um papel comum a todos do time: equipe de projeto.
+
+
+
+| **Papel**| **Responsabilidade** | **Envolvidos**|
+|--------------------|--------------------------------------------|:---------------------------------------:|
+|Gerente do Projeto|Organizar atividades e recursos para atingir os objetivos do projeto;
+Gerenciar escopo, tempo, custo e qualidade;
+Realizar monitoramento e controle do projeto.|André Guedes, Augusto Modesto, Cristovão Frinhani, Jonathan Moraes, Tainara Reis.|
+
 |Desenvolvedor|Desenvolver em termos de código a solução de software bem como manter documentação||
 |Equipe de projeto||Todos os membros da equipe|
 
@@ -114,4 +128,3 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 |Google Hangouts|Comunicação|Reuniões online para: compartilhamento de tela; trabalho em conjunto, discussões, outros.
 |Google Drive|Compartilhamento|Gerenciamento, armazenamento e controle das informações do projeto e de artefatos e suas mudanças|
 |GitHub|Versionamento do código|Permitir que a equipe trabalhe remotamente sem  que hajam conflitos no código;|Relacionar o desenvolvedor do código ao código produzido pelo mesmo;|
-
