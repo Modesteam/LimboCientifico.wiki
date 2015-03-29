@@ -97,5 +97,6 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 ##Partes Interessadas
 O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangência do tema abordado. A tabela abaixo explicita o público passível de maior interesse nas vantagens oportunizadas pelo sistema proposto.
 
-|  **Interessados**  |   **Descrição**                               | Interesses/Justificativa |
-|--------------------|-----------------------------------------------|:------------:|
+|  **Interessados**  |               **Descrição**          |          Interesses/Justificativa       |
+|--------------------|--------------------------------------|:---------------------------------------:|
+|Condutores de veículos|É habilitado para dirigir veículos em dada(s) categoria(s).|Tomar conhecimento sobre a incidência de infrações de trânsito nos trajetos em que é condutor de veículo.|
