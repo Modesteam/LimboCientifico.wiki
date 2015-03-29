@@ -93,3 +93,8 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 |   Release 01                                               |  09/05/2015  |
 |   Conclusão do Desenvolvimento do Sistema                  |  21/06/2015  |
 |   Release 02                                               |  27/06/2015  |
+
+##Partes Interessadas
+O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangência do tema abordado. A tabela abaixo explicita o público passível de maior interesse nas vantagens oportunizadas pelo sistema proposto.
+
+|  **Interessados** |   **Descrição**   | Interesses/Justificativa |
