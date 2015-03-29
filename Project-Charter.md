@@ -66,3 +66,10 @@ Assim, a equação do Custo Total do Projeto é:
 > Custo Total do Projeto = 422000
 
 A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
+
+# Entregáveis do Projeto
+
+**Pardal** possuirá, ao todo, dois entregáveis, com seus [marcos]{marcos-do-projeto} definidos de acordo com a ementa da disciplina, são eles:
+
+* **Release 01**:
+* O que é: XX
