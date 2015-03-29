@@ -105,5 +105,13 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 |Equipe de projeto||Todos os membros da equipe|
 
 ##Ferramentas e Estratégia de Comunicação
-| **Ferramentas**  | **Finalidade Geral** | **Finalidades específicas** |
+| **Ferramentas**  | **Finalidade Principal** | **Finalidades específicas** |
 |--------------------|--------------------------------------|:---------------------------------------:|
+|Grupo no Facebook|Comunicação|Informes gerais|
+|WhatsApp|Comunicação|Comunicação informal|
+|Trello|Gerenciamento|Manter a equipe informada sobre: novas tarefas, tarefas finalizadas, datas, planejamento geral, responsabilidades.|
+|Google Hangouts|Comunicação|Reuniões online para: compartilhamento de tela; trabalho em conjunto, discussões, outros.
+|Google Drive|Compartilhamento|Gerenciamento, armazenamento e controle das informações do projeto e de artefatos e suas mudanças|
+|GitHub|Versionamento do código|Permitir que a equipe trabalhe remotamente sem  que hajam conflitos no código;
+Relacionar o desenvolvedor do código ao código produzido pelo mesmo;|
+
