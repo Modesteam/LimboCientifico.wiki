@@ -108,13 +108,9 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 A equipe é composta por dois papéis bem definidos: gerente do projeto e desenvolvedor. E um papel comum a todos do time: equipe de projeto.
 
 
-
 | **Papel**| **Responsabilidade** | **Envolvidos**|
 |--------------------|--------------------------------------------|:---------------------------------------:|
-|Gerente do Projeto|Organizar atividades e recursos para atingir os objetivos do projeto;
-Gerenciar escopo, tempo, custo e qualidade;
-Realizar monitoramento e controle do projeto.|André Guedes, Augusto Modesto, Cristovão Frinhani, Jonathan Moraes, Tainara Reis.|
-
+|Gerente do Projeto|Organizar atividades e recursos para atingir os objetivos do projeto; Gerenciar escopo, tempo, custo e qualidade; Realizar monitoramento e controle do projeto.|André Guedes, Augusto Modesto, Cristovão Frinhani, Jonathan Moraes, Tainara Reis.|
 |Desenvolvedor|Desenvolver em termos de código a solução de software bem como manter documentação||
 |Equipe de projeto||Todos os membros da equipe|
 
