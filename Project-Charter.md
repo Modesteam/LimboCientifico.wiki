@@ -42,18 +42,21 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 
 Durante a fase de iniciação, qualquer estimativa de custo contém consigo uma grande probabilidade de falhar como referência de custo para _stakeholders_ e _sponsors_. Por isso, consideramos apenas a ordem de grandeza estimada para o **Pardal**. Suas variáveis podem ser vistas a seguir:
 
-*. **(T)empo**: O período do projeto compreende aproximadamente 15 semanas, na qual arredondaremos para 4 meses;
+* **(T)empo**: O período do projeto compreende aproximadamente 15 semanas, na qual arredondaremos para 4 meses;
 
-*. **(E)ngenheiro de Software**: Apesar de nos Estados Unidos um Engenheiro de Software possuir um salário médio de cerca de US$ 120.000,00 por ano[1](http://www.tecmundo.com.br/google/60978-20-cargos-pagos-google-estados-unidos.htm) - Isto é: US$ 10.000,00 por mês, cerca de R$ 32.400,00 por mês -, no Brasil o salário médio de um Engenheiro de Software em São Paulo é cotado em R$ 6.000,00[2](http://www.catho.com.br/profissoes/engenheiro-de-software);
+* **(E)ngenheiro de Software**: Apesar de nos Estados Unidos um Engenheiro de Software possuir um salário médio de cerca de US$ 120.000,00 por ano[1](http://www.tecmundo.com.br/google/60978-20-cargos-pagos-google-estados-unidos.htm) - Isto é: US$ 10.000,00 por mês, cerca de R$ 32.400,00 por mês -, no Brasil o salário médio de um Engenheiro de Software em São Paulo é cotado em R$ 6.000,00[2](http://www.catho.com.br/profissoes/engenheiro-de-software);
 
-*. **(Ti)me**: Nosso time é constituído por 11 estudantes de Engenharia de Software, nas quais serão considerados para este projeto como Engenheiros de Software convencionais de São Paulo. Não haverá, também, diferenças de salário entre os integrantes, mesmo que seus papéis divergem no que tange gestão e desenvolvimento. Todos serão considerados como iguais profissionais, Engenheiros de Software;
+* **(Ti)me**: Nosso time é constituído por 11 estudantes de Engenharia de Software, nas quais serão considerados para este projeto como Engenheiros de Software convencionais de São Paulo. Não haverá, também, diferenças de salário entre os integrantes, mesmo que seus papéis divergem no que tange gestão e desenvolvimento. Todos serão considerados como iguais profissionais, Engenheiros de Software;
 
 * **(A)paratos Tecnológicos**: Consideraremos um custo inicial de R$ 4.000,00 para cada integrante do time para a aquisição de todo e quaisquer aparatos tecnológicos necessários para o desenvolvimento do projeto. Isto inclui: Computadores, licenças de software, etc;
 
 * **(S)crum Masters**: Consideraremos, também, os dois Coaches como Scrum Masters, em um valor salarial mensal de R$ 8.000,00[3](http://www.ceviu.com.br/buscar/vaga/emprego-gerente-de-projetos-scrum-master-curitiba-pr-135197 );
 
-*. **(P)roduct Manager**: Consideraremos, por fim, o professor da disciplina como Product Manager, em um valor salarial mensal de R$ 12.000,00[4](http://www.federprogetti.org/main/media/pages/63/attach/guida_salarial_brasil_2013.pdf);
+* **(P)roduct Manager**: Consideraremos, por fim, o professor da disciplina como Product Manager, em um valor salarial mensal de R$ 12.000,00[4](http://www.federprogetti.org/main/media/pages/63/attach/guida_salarial_brasil_2013.pdf);
 
-*. **(Al)uguel da Sede**: Consideraremos um custo mensal de aluguel de imóvel, de R$ 7.000,00;
+* **(Al)uguel da Sede**: Consideraremos um custo mensal de aluguel de imóvel, de R$ 7.000,00;
 
-*. **(M)anutenção**: Consideraremos um custo mensal de manutenção do projeto de R$ 1.500,00.
+* **(M)anutenção**: Consideraremos um custo mensal de manutenção do projeto de R$ 1.500,00.
+
+Assim, a equação do Custo Total do Projeto é:
+> Custo Total do Projeto = 
