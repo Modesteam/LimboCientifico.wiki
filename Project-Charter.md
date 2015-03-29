@@ -120,7 +120,7 @@ A equipe é composta por dois papéis bem definidos: gerente do projeto e desenv
 |--------------------|--------------------------------------|:---------------------------------------:|
 |Grupo no Facebook|Comunicação|Informes gerais|
 |WhatsApp|Comunicação|Comunicação informal|
+|Google Hangouts|Comunicação|Reuniões online para: compartilhamento de tela; trabalho em conjunto, discussões, outros.|
 |Trello|Gerenciamento|Manter a equipe informada sobre: novas tarefas, tarefas finalizadas, datas, planejamento geral, responsabilidades.|
-|Google Hangouts|Comunicação|Reuniões online para: compartilhamento de tela; trabalho em conjunto, discussões, outros.
 |Google Drive|Compartilhamento|Gerenciamento, armazenamento e controle das informações do projeto e de artefatos e suas mudanças|
 |GitHub|Versionamento do código|Permitir que a equipe trabalhe remotamente sem  que hajam conflitos no código;|Relacionar o desenvolvedor do código ao código produzido pelo mesmo;|
