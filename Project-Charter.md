@@ -105,6 +105,7 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 |Equipe de projeto||Todos os membros da equipe|
 
 ##Ferramentas e Estratégia de Comunicação
+
 | **Ferramentas**  | **Finalidade Principal** | **Finalidades específicas** |
 |--------------------|--------------------------------------|:---------------------------------------:|
 |Grupo no Facebook|Comunicação|Informes gerais|
