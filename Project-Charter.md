@@ -85,11 +85,11 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 
 # Marcos do Projeto
 
-|              **Nome**               |   **Data**   |
-|-------------------------------------|:------------:|
-|   Definição do Documento de Visão   |  29/03/2015  |
-|   Definição de Requisitos e Arquitetura do Sistema   |  05/04/2015  |
+|                         **Nome**                           |   **Data**   |
+|------------------------------------------------------------|:------------:|
+|   Definição do Documento de Visão                          |  29/03/2015  |
+|   Definição de Requisitos e Arquitetura do Sistema         |  05/04/2015  |
 |   Conclusão do Desenvolvimento da Arquitetura do Sistema   |  26/04/2015  |
-|   Release 01 |  09/05/2015  |
-|   Conclusão do Desenvolvimento do Sistema   |  21/06/2015  |
-| Release 02 | 27/06/2015 |
+|   Release 01                                               |  09/05/2015  |
+|   Conclusão do Desenvolvimento do Sistema                  |  21/06/2015  |
+|   Release 02                                               |  27/06/2015  |
