@@ -100,3 +100,5 @@ O sistema Pardal será de interesse a uma grande gama de pessoas dada a abrangê
 |  **Interessados**  |               **Descrição**          |          Interesses/Justificativa       |
 |--------------------|--------------------------------------|:---------------------------------------:|
 |Condutores de veículos|É habilitado para dirigir veículos em dada(s) categoria(s).|Tomar conhecimento sobre a incidência de infrações de trânsito nos trajetos em que é condutor de veículo.|
+|Pessoas em território brasileiro|-|Visto que a locomoção por diversos trajetos envolvem rodovias federais é inevitável que quaisquer pessoas que estejam em território brasileiro façam uso das mesmas.|
+
