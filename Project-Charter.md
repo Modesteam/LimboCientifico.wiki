@@ -6,5 +6,10 @@
 
 Os dados são oriundos de bases abertas do governo federal brasileiro, segundo a lei de nº 12.527/2011 no qual regulamenta o acesso a informações públicas. Apesar dos dados serem abertos, não existe uma aplicação com critérios mínimos de usabilidade para acesso a essas informações de forma ágil e prática. Para isso, alguns alunos da Universidade de Brasília do curso de Engenharia de Software, no intuito de promover a cidadania, decidiram por iniciar este projeto para tornar esse problema uma solução para qualquer cidadão.
 
-Assim sendo, o projeto prevê uma série de informações estatísticas a fim de conscientizar a população de informações que sejam úteis e relevantes ao interesse público.  
+Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim de conscientizar a população de informações que sejam úteis e relevantes ao interesse público.
 
+# Premissas do Projeto
+
+1. **Pardal** tornará mais transparentes os dados disponibilizados pelo DPRF;
+1. Todo esforço gasto no **Pardal** é visto como uma forma de retorno a população uma vez que alunos de faculdades públicas são mantidos com recursos públicos;
+1. Todos os artefatos produzidos serão disponibilizados abertamente a comunidade para fins de otimização e transparência no desenvolvimento;
