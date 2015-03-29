@@ -111,7 +111,7 @@ A equipe é composta por dois papéis bem definidos: gerente do projeto e desenv
 | **Papel**| **Responsabilidade** | **Envolvidos**|
 |--------------------|--------------------------------------------|:---------------------------------------:|
 |Gerente do Projeto|Organizar atividades e recursos para atingir os objetivos do projeto; Gerenciar escopo, tempo, custo e qualidade; Realizar monitoramento e controle do projeto.|André Guedes, Augusto Modesto, Cristovão Frinhani, Jonathan Moraes, Tainara Reis.|
-|Desenvolvedor|Desenvolver em termos de código a solução de software bem como manter documentação||
+|Desenvolvedor|Desenvolver em termos de código a solução de software bem como manter documentação|Luís Filipe, Luís Henrique, Lucas Rufino, Rafael Akiyoshi, Laércio Júnior, Ricardo Canela|
 |Equipe de projeto||Todos os membros da equipe|
 
 ##Ferramentas e Estratégia de Comunicação
