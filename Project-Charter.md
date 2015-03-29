@@ -21,3 +21,14 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 1. Os dados disponibilizados pela DPRF não sofreram nenhuma atualização desde o ano de 2013, o que inviabiliza atualizações futuras a menos que sejam divulgados novos dados no portal de dados abertos;
 1. O projeto conta com recursos dos próprios alunos, logo, seu desenvolvimento está limitado ao custo máximo definido;
 1. O tempo disponível para desenvolvimento do projeto é de aproximadamente 15 semanas.
+
+# Riscos do Projeto
+
+1. **Pardal** não tornar mais transparente os dados disponibilizados pelo DPRF;
+> **Plano de Ação**: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
+1. O projeto não traz retornos consideráveis para a população brasileira;
+> **Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
+1. Os artefatos produzidos não estão disponíveis à comunidade.
+Plano de Ação: Estabelecer nova ferramenta de armazenamento de artefatos que permita a visualização dos artefatos pela comunidade.
+1. A produção não possui qualidade e excelência.
+Plano de Ação: Reestruturar organização e seus processos de desenvolvimento, agregar esforço para refatoração e aperfeiçoamento dos artefatos e sistemas.
