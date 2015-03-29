@@ -25,12 +25,11 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 # Riscos do Projeto
 
 1. **Pardal** não tornar mais transparente os dados disponibilizados pelo DPRF;
-
-> Plano de Ação: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
+	**Plano de Ação**: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
 
 1. O projeto não traz retornos consideráveis para a população brasileira;
-> **Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
-1. Os artefatos produzidos não estão disponíveis à comunidade.
-Plano de Ação: Estabelecer nova ferramenta de armazenamento de artefatos que permita a visualização dos artefatos pela comunidade.
+	**Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
+1. Os artefatos produzidos não estão disponíveis à comunidade;
+	**Plano de Ação**: Estabelecer nova ferramenta de armazenamento de artefatos que permita a visualização dos artefatos pela comunidade.
 1. A produção não possui qualidade e excelência.
-Plano de Ação: Reestruturar organização e seus processos de desenvolvimento, agregar esforço para refatoração e aperfeiçoamento dos artefatos e sistemas.
+	**Plano de Ação**: Reestruturar organização e seus processos de desenvolvimento, agregar esforço para refatoração e aperfeiçoamento dos artefatos e sistemas.
