@@ -59,7 +59,7 @@ Durante a fase de iniciação, qualquer estimativa de custo contém consigo uma 
 * **(M)anutenção**: Consideraremos um custo mensal de manutenção do projeto de R$ 1.500,00.
 
 Assim, a equação do Custo Total do Projeto é:
-> Custo Total do Projeto = T * ( (Ti*E) + S + P + Al + M) + (Ti*A)
+> Custo Total do Projeto = T * ( (Ti * E) + S + P + Al + M) + (Ti * A)
 
 > Custo Total do Projeto = 4 * ( (11*6000) + 8000 + 120000 + 7000 + 1500) + (11*4000)
 
