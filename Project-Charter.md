@@ -13,3 +13,11 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 1. **Pardal** tornará mais transparentes os dados disponibilizados pelo DPRF;
 1. Todo esforço gasto no **Pardal** é visto como uma forma de retorno a população uma vez que alunos de faculdades públicas são mantidos com recursos públicos;
 1. Todos os artefatos produzidos serão disponibilizados abertamente a comunidade para fins de otimização e transparência no desenvolvimento;
+1. A execução do projeto, apesar de ser acadêmico, é considerado como algo importante para a sociedade. Para tanto, preza-se pela excelência em sua produção.
+
+# Restrições do Projeto
+
+1. **Pardal** está voltada exclusivamente para a plataforma móvel, especificamente para o sistema operacional Android versão X.X;
+1. Os dados disponibilizados pela DPRF não sofreram nenhuma atualização desde o ano de 2013, o que inviabiliza atualizações futuras a menos que sejam divulgados novos dados no portal de dados abertos;
+1. O projeto conta com recursos dos próprios alunos, logo, seu desenvolvimento está limitado ao custo máximo definido;
+1. O tempo disponível para desenvolvimento do projeto é de aproximadamente 15 semanas.
