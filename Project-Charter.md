@@ -71,5 +71,16 @@ A ordem de grandeza do Custo Total do Projeto é, então, de 10^5 reais.
 
 **Pardal** possuirá, ao todo, dois entregáveis, com seus [marcos]{marcos-do-projeto} definidos de acordo com a ementa da disciplina, são eles:
 
-* **Release 01**:
-* O que é: XX
+## Release 01
+
+* **Descrição do Produto**: Composto pela arquitetura de software do **Pardal** implementada e, ao menos, uma funcionalidade agregada;
+* **Período de Desenvolvimento**: De 09/03/2015 à 03/05/2015;
+* **Data da Entrega**: 09/05/2015.
+
+## Release 02
+
+* **Descrição do Produto**: Composto pelo sistema final em funcionamento;
+* **Período de Desenvolvimento**: De 10/05/2015 à 21/06/2015;
+* **Data da Entrega**: 27/06/2015.
+
+# Marcos do Projeto [[My Internal Link|marcos-do-projeto]]
