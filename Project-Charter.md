@@ -28,8 +28,19 @@ Assim sendo, o **Pardal** prevê uma série de informações estatísticas a fim
 > **Plano de Ação**: Desenvolver funcionalidades de novos requisitos que garantam a transparência dos dados. 
 
 2. O projeto não traz retornos consideráveis para a população brasileira;
-       **Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
+> **Plano de Ação**: Redefinir escopo do projeto para funcionalidades que tragam benefícios tangíveis para a população brasileira.
+
 3. Os artefatos produzidos não estão disponíveis à comunidade;
-       **Plano de Ação**: Estabelecer nova ferramenta de armazenamento de artefatos que permita a visualização dos artefatos pela comunidade.
+> **Plano de Ação**: Estabelecer nova ferramenta de armazenamento de artefatos que permita a visualização dos artefatos pela comunidade.
+
 4. A produção não possui qualidade e excelência.
-       **Plano de Ação**: Reestruturar organização e seus processos de desenvolvimento, agregar esforço para refatoração e aperfeiçoamento dos artefatos e sistemas.
+> **Plano de Ação**: Reestruturar organização e seus processos de desenvolvimento, agregar esforço para refatoração e aperfeiçoamento dos artefatos e sistemas.
+
+# Custos do Projeto
+
+> **Pardal** é um projeto acadêmico, sem fins de negócio. Devido a isso, toda análise de custo não satisfaz a realidade, servem apenas como atividades didáticas.
+
+Durante a fase de iniciação, qualquer estimativa de custo contém consigo uma grande probabilidade de falhar como referência de custo para _stakeholders_ e _sponsors_. Por isso, consideramos apenas a ordem de grandeza estimada para o **Pardal**. Suas variáveis podem ser vistas a seguir:
+
+Pessoas. XYZ
+AASDASD. ZZZ
